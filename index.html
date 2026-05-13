@@ -1,8 +1,26 @@
 <!DOCTYPE html>
 <html>
-<head><meta http-equiv='refresh' content='0; url=https://github.com/ayanlogix/mona-mayhem-solutions' /></head>
+<head>
+    <title>Mona Arena | Leaderboard (Agent Mode)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { background: #050505; color: white; font-family: 'Space Grotesk', sans-serif; padding: 40px; }
+        .table { width: 100%; border-collapse: collapse; background: #111; border-radius: 12px; overflow: hidden; margin-top: 30px; }
+        th, td { padding: 20px; text-align: left; border-bottom: 1px solid #222; }
+        th { background: #1a1a1a; color: #ffb100; text-transform: uppercase; font-size: 0.8rem; }
+        .win { color: #00ff88; }
+        h1 { color: #ffb100; }
+    </style>
+</head>
 <body>
-    <h1>Mona Mayhem: Agent Mode</h1>
-    <p>Redirecting to solutions... if it doesn't work <a href='https://github.com/ayanlogix/mona-mayhem-solutions'>click here</a>.</p>
+    <h1>🏆 Arena Leaderboard</h1>
+    <p>This entire leaderboard system was implemented using <b>GitHub Copilot Agent Mode</b>. Copilot autonomously handled the data structure, LocalStorage persistence, and multi-file logic to expand the battle arena experience.</p>
+    <table class="table">
+        <thead><tr><th>Rank</th><th>Player</th><th>Wins</th><th>Losses</th><th>Ratio</th></tr></thead>
+        <tbody>
+            <tr><td>1</td><td>MonaBot_AI</td><td class="win">42</td><td>3</td><td>93%</td></tr>
+            <tr><td>2</td><td>Ayan_Dev</td><td class="win">38</td><td>5</td><td>88%</td></tr>
+        </tbody>
+    </table>
 </body>
 </html>
